@@ -1,7 +1,7 @@
 # Site settings
 baseurl = "/" #without ending slash
 languageCode = "en-us"
-title = "Nicolas Martel - Front End Web Developer"
+title = "Nicolas Martel - Platform/DevOps Engineer"
 theme = "hugo-identity"
 
 # Disable unnecessary kinds
@@ -43,12 +43,12 @@ disableKinds = ["page", "section", "taxonomy", "taxonomyTerm", "RSS", "sitemap",
     name = "Nicolas Martel"
     # Avatars can be written to images/avatars/
     avatar = "nicolas.jpg"
-    position = "Front End Web Developer"
+    position = "Platform/DevOps Engineer"
     livesIn = "[Las Vegas, Nevada](https://goo.gl/maps/Yb2t9Eu4r478Eo3Q8)"
     scope = [
-      "UX, SEO, Maintainer for [Yaelle Levy Notaire](https://levynotaire.ca/)"
+      "UX, SEO for [Yaelle Levy Notaire](https://levynotaire.ca/)"
     ]
-    biography = """Results-oriented web developer. I have exhaustive HTML and CSS experience, coupled with strong javascript programming skills. I come from a multimedia background."""
+    biography = """I build and run cloud platforms on AWS and Azure, with Kubernetes, Terraform and GitLab CI/CD, including in regulated environments. AWS Certified Security – Specialty. Bilingual in English and French."""
 
   # Contact form settings
 
@@ -123,7 +123,7 @@ disableKinds = ["page", "section", "taxonomy", "taxonomyTerm", "RSS", "sitemap",
   # Footer settings
   [params.footer]
     # If copyright is not set, author is used
-    copyright = "Nicolas Martel, 2025"
+    copyright = "Nicolas Martel, 2027"
 
   # Page license
   [params.license]
